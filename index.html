@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cambridge Roofworks - Digital Presence Audit</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --ink:#e6edf3; --mut:#9aa7b4;
+    --line:#2a3340; --accent:#d4b464; --good:#3fb950; --ok:#bb8009; --warn:#d29922;
+    --bad:#f85149; --gradF:#f85149; --gradD:#e8702a; --gradC:#d29922; --gradB:#3fb950; --gradA:#2ea043;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--mut);font-weight:600}
+
+  header{padding:46px 0 28px;border-bottom:1px solid var(--line);
+    background:radial-gradient(1200px 400px at 70% -10%,rgba(212,180,100,.20),transparent)}
+  h1{font-size:30px;font-weight:800;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--mut);font-size:15px}
+
+  .hero{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;margin:34px 0 8px}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}}
+  .gradecard{background:linear-gradient(160deg,#241a10,#1c2330);border:1px solid var(--line);
+    border-radius:18px;padding:26px;text-align:center;position:relative;overflow:hidden}
+  .gradecard:before{content:"";position:absolute;inset:0;
+    background:radial-gradient(300px 160px at 50% 0,rgba(210,153,34,.22),transparent)}
+  .bigletter{font-size:96px;font-weight:900;line-height:1;color:var(--gradD);position:relative;
+    text-shadow:0 0 40px rgba(232,112,42,.45)}
+  .score100{font-size:18px;color:var(--mut);margin-top:6px;position:relative}
+  .heroread h2{font-size:21px;font-weight:800;margin-bottom:10px}
+  .heroread p{color:var(--mut);font-size:15.5px}
+  .heroread .tag{display:inline-block;margin-top:14px;padding:6px 12px;border:1px solid var(--line);
+    border-radius:999px;font-size:13px;color:var(--ink);background:var(--panel)}
+
+  section{padding:34px 0;border-bottom:1px solid var(--line)}
+  .h{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin-bottom:18px}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .row{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+  .rname{font-weight:600;font-size:15px}
+  .bar{height:7px;background:#0b0f15;border-radius:99px;margin-top:9px;overflow:hidden}
+  .fill{height:100%;border-radius:99px}
+  .badge{font-weight:800;font-size:15px;min-width:46px;height:46px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;color:#0d1117}
+  .gF{background:var(--gradF)}.gD{background:var(--gradD)}.gC{background:var(--gradC)}
+  .gB{background:var(--gradB);color:#06210f}.gA{background:var(--gradA);color:#06210f}
+  .sc{font-size:12px;color:var(--mut);margin-top:3px}
+
+  .flag{background:linear-gradient(160deg,#2a1512,#1c2330);border:1px solid #7a3025;border-radius:14px;padding:22px}
+  .flag .flabel{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--bad);font-weight:800;margin-bottom:8px}
+  .flag p{color:var(--mut);font-size:14.5px}
+  .flag p+p{margin-top:10px}
+
+  .opp{background:linear-gradient(160deg,#0f2417,#161b22);border:1px solid #1f6f3a;border-radius:14px;padding:22px}
+  .opp .num{font-size:22px;font-weight:900;color:var(--good)}
+  .opp p{color:var(--mut);font-size:14px;margin-top:10px}
+
+  ul.road{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:760px){ul.road{grid-template-columns:1fr}}
+  ul.road li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:8px;padding:11px 14px;font-size:14.5px}
+  .road2 li{border-left-color:var(--good)}
+
+  .cta{text-align:center;padding:40px 0 56px}
+  .cta h2{font-size:22px;font-weight:800;margin-bottom:8px}
+  .cta p{color:var(--mut);font-size:15px}
+  footer{color:var(--mut);font-size:12.5px;text-align:center;padding:22px 0 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Digital Presence Audit</div>
+    <h1>Cambridge Roofworks</h1>
+    <div class="sub">Cambridgeshire &amp; Surrounding Counties &nbsp;&middot;&nbsp; Proof, Positioning &amp; Premium Readiness</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="gradecard">
+      <div class="eyebrow" style="position:relative">Overall Grade</div>
+      <div class="bigletter">D+</div>
+      <div class="score100">58 / 100</div>
+    </div>
+    <div class="heroread">
+      <h2>Real credentials, real named reviews, and a portfolio that isn't actually yours.</h2>
+      <p>Jordan has 14+ years' experience and five real named testimonials on-site, genuine proof. But the "our work" gallery is built entirely from stock and third-party photography, including one image filenamed after a different roofing company in a different county. If you're trying to justify higher prices, showing someone else's roof is the single worst thing to have on the page.</p>
+      <span class="tag">Real named testimonials &nbsp;&bull;&nbsp; Zero real project photos found &nbsp;&bull;&nbsp; One image traced to another company</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="h">Flagged Finding</div>
+    <div class="flag">
+      <div class="flabel">Not Your Work, Shown As Your Work</div>
+      <p>The project gallery includes an Alpine chalet with icicles, a rooftop that reads as Eastern European commercial architecture, US-style commercial flat roofing with American safety gear, and one file literally named after "GS Roofing and Driveways Ltd" in Cheltenham, a different company, over 100 miles away.</p>
+      <p>None of this is a small styling issue. If a prospective customer or their partner does a reverse image search before paying premium prices, this is the fastest way to lose trust entirely. This gets fixed before anything else, including before any reprice conversation.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="h">The Scorecard</div>
+    <div class="grid">
+      <div class="row"><div><div class="rname">Brand &amp; Domain</div><div class="bar"><div class="fill" style="width:82%;background:var(--gradB)"></div></div><div class="sc">Genuinely strong gold/black premium logo and branding, real domain</div></div><div class="badge gB">B+</div></div>
+      <div class="row"><div><div class="rname">Website Design &amp; UX</div><div class="bar"><div class="fill" style="width:65%;background:var(--gradC)"></div></div><div class="sc">Clean modern build, undermined entirely by the photo issue below</div></div><div class="badge gC">C</div></div>
+      <div class="row"><div><div class="rname">Site Speed &amp; Technical</div><div class="bar"><div class="fill" style="width:72%;background:var(--gradC)"></div></div><div class="sc">Reasonable load time, around half a second</div></div><div class="badge gC">B-</div></div>
+      <div class="row"><div><div class="rname">On-Page SEO</div><div class="bar"><div class="fill" style="width:55%;background:var(--gradD)"></div></div><div class="sc">Meta description present, zero LocalBusiness schema</div></div><div class="badge gD">D+</div></div>
+      <div class="row"><div><div class="rname">Reviews &amp; Reputation</div><div class="bar"><div class="fill" style="width:75%;background:var(--gradC)"></div></div><div class="sc">5 real named testimonials on-site, genuinely strong proof</div></div><div class="badge gC">B</div></div>
+      <div class="row"><div><div class="rname">Portfolio Authenticity</div><div class="bar"><div class="fill" style="width:5%;background:var(--gradF)"></div></div><div class="sc">Every "project" photo found traces to stock imagery or a different company entirely</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Premium Positioning</div><div class="bar"><div class="fill" style="width:45%;background:var(--gradD)"></div></div><div class="sc">Real 14+ years experience and premium branding, undercut by fake proof</div></div><div class="badge gD">D+</div></div>
+      <div class="row"><div><div class="rname">Tracking &amp; Ads Readiness</div><div class="bar"><div class="fill" style="width:15%;background:var(--gradF)"></div></div><div class="sc">Zero analytics or conversion tracking detected anywhere on the site</div></div><div class="badge gF">F</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="h">The Real Opportunity</div>
+    <div class="opp">
+      <div class="num">Fix the proof before touching the price</div>
+      <p>Jordan wants to raise prices and hold or reduce volume, that only works if the site backs up a premium claim with premium, real proof. Right now it does the opposite. Real project photography plus the real testimonials already on-site would let the premium positioning actually hold up under scrutiny.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="h">Priority Roadmap - Fix First</div>
+    <ul class="road">
+      <li>Remove every stock/third-party photo immediately, especially the one traced to another company</li>
+      <li>Replace with real job photography, even phone photos from recent jobs are more credible than stock imagery</li>
+      <li>Add LocalBusiness / GeneralContractor schema markup, currently zero</li>
+      <li>Install GA4 and a conversion pixel before any ad spend</li>
+    </ul>
+    <div class="h" style="margin-top:24px">Build Next - Premium Positioning</div>
+    <ul class="road road2">
+      <li>Reposition pricing to match the real 14+ years' experience and named testimonials</li>
+      <li>Build a CRM to protect margin on fewer, higher-value jobs rather than chasing volume</li>
+      <li>Launch targeted ads once the proof and pricing are aligned, not before</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <h2>Real experience, real reviews, and a portfolio that could get him caught out.</h2>
+    <p>This isn't a demand problem. It's a credibility risk sitting right where the proof should be, and it's fixable before the reprice conversation even starts.</p>
+  </div>
+
+</div>
+
+<footer>Prepared by Andrei Givero &middot; AG Consulting &nbsp;|&nbsp; andrei170.github.io/ag1</footer>
+</body>
+</html>
